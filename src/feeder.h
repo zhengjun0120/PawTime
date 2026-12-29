@@ -18,6 +18,10 @@ public:
     int stock = 1360, base = 24, humidity = 55;
     bool silent = false, drop = false;
     explicit Feeder(QObject *parent = nullptr);
+    ~Feeder() override {
+        if (peer)
+            peer->abort();
+    }
     bool start(quint16 port = Wire::port);
     void stop();
     quint16 port() const { return server.serverPort(); }

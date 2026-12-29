@@ -10,7 +10,8 @@ class Controller : public QObject {
     QTcpSocket socket;
     Wire::Decoder decoder;
     QTimer poll;
-    QElapsedTimer heart;
+    QElapsedTimer heart, startup;
+    QDateTime firstScan = QDateTime::currentDateTime();
     QHash<QString, qint64> pending;
     QString lastSample;
     quint16 port;
@@ -21,6 +22,7 @@ class Controller : public QObject {
 
 public:
     explicit Controller(Store &, quint16 port = Wire::port);
+    ~Controller() override { socket.abort(); }
     bool online = false;
     int stock = 0, rh = 0;
     double temp = 0;

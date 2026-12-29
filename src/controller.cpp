@@ -16,6 +16,7 @@ Controller::Controller(Store &s, quint16 p) : store(s), port(p) {
     });
     socket.setReadBufferSize(8192);
     connect(&socket, &QTcpSocket::readyRead, this, &Controller::receive);
+    startup.start();
     poll.start(500);
 }
 void Controller::setEnabled(bool on) {
@@ -35,6 +36,14 @@ void Controller::tick() {
     for (auto id : pending.keys())
         if (QDateTime::currentMSecsSinceEpoch() - pending.value(id) > 3000)
             finish(id, "待核实", "应答超时，勿重复投喂");
+    // 首次扫描等首帧，最多两秒。保留进程启动时所在的分钟，避免跨分漏检。
+    if (firstScan.isValid()) {
+        if (!online && startup.elapsed() < 2000)
+            return;
+        auto when = firstScan;
+        firstScan = QDateTime();
+        due(when);
+    }
     due(QDateTime::currentDateTime());
 }
 QString Controller::warning() const {
