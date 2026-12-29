@@ -70,6 +70,34 @@ private slots:
                                   2200);
         QCOMPARE(f.stock, 1325);
     }
+    void burstStatus() {
+        Store s;
+        QVERIFY(s.open(":memory:"));
+        Feeder f;
+        QVERIFY(f.start(0));
+        Controller c(s, f.port());
+        QTRY_VERIFY(c.online);
+        f.stock = 890;
+        f.report();
+        f.stock = 210;
+        f.report();
+        f.stock = 37;
+        f.report();
+        QTRY_COMPARE(c.stock, 37);
+        QCOMPARE(s.scalar("SELECT stock FROM samples ORDER BY stamp DESC LIMIT 1").toInt(), 37);
+    }
+    void heartbeat() {
+        Store s;
+        QVERIFY(s.open(":memory:"));
+        Feeder f;
+        QVERIFY(f.start(0));
+        Controller c(s, f.port());
+        QTRY_VERIFY(c.online);
+        f.silent = true;
+        QTRY_VERIFY_WITH_TIMEOUT(!c.online, 8200);
+        f.silent = false;
+        QTRY_VERIFY(c.online);
+    }
     void missingAck() {
         Store s;
         QVERIFY(s.open(":memory:"));
