@@ -57,6 +57,19 @@ private slots:
         QVERIFY(f.start(port));
         QTRY_VERIFY(c.online);
     }
+    void startupSchedule() {
+        Store s;
+        QVERIFY(s.open(":memory:"));
+        Feeder f;
+        QVERIFY(f.start(0));
+        QVERIFY(s.run("UPDATE plans SET enabled=1,clock=? WHERE id=1",
+                      {QTime::currentTime().toString("HH:mm")}));
+        Controller c(s, f.port());
+        QTRY_VERIFY(c.online);
+        QTRY_COMPARE_WITH_TIMEOUT(s.scalar("SELECT result FROM feeds").toString(), QString("成功"),
+                                  2200);
+        QCOMPARE(f.stock, 1325);
+    }
     void missingAck() {
         Store s;
         QVERIFY(s.open(":memory:"));
