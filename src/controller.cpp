@@ -1,5 +1,5 @@
 #include "controller.h"
-#include <QSet>
+
 Controller::Controller(Store &s, quint16 p) : store(s), port(p) {
     connect(&poll, &QTimer::timeout, this, &Controller::tick);
     connect(&socket, &QTcpSocket::connected, this, [this] {
@@ -81,12 +81,11 @@ void Controller::receive() {
             temp = p["temp10"].toInt() / 10.;
             rh = p["rh"].toInt();
             auto stamp = QDateTime::currentDateTime().toString("yyyy-MM-dd HH:mm:ss");
-            if (lastSample != stamp) {
-                if (!store.run("INSERT OR REPLACE INTO samples VALUES(?,?,?,?)",
-                               {stamp, temp, rh, stock}))
-                    emit event(store.error);
-                lastSample = stamp;
-            }
+            // 一秒内收到多条状态时保留最后一条。
+            if (!store.run("INSERT OR REPLACE INTO samples VALUES(?,?,?,?)",
+                           {stamp, temp, rh, stock}))
+                emit event(store.error);
+
             if (before != warning())
                 emit event(warning().isEmpty() ? "设备状态正常" : "告警 " + warning());
             emit state();

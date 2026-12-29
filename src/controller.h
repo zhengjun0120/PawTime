@@ -13,7 +13,7 @@ class Controller : public QObject {
     QElapsedTimer heart, startup;
     QDateTime firstScan = QDateTime::currentDateTime();
     QHash<QString, qint64> pending;
-    QString lastSample;
+
     quint16 port;
     bool enabled = true;
     void receive();
