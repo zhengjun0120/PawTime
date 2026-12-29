@@ -74,6 +74,7 @@ QPixmap mascot() {
 }
 void apply() {
     qApp->setStyle("Fusion");
+    qApp->setPalette(qApp->style()->standardPalette());
     qApp->setWindowIcon(QIcon(mascot()));
     qApp->setStyleSheet(R"(
  *{font-family:"Microsoft YaHei UI";font-size:14px;color:#203932;}
@@ -104,6 +105,10 @@ void apply() {
  QProgressBar{border:none;background:#e6eee9;border-radius:4px;max-height:8px;}
  QProgressBar::chunk{background:#12a479;border-radius:4px;}
  QCheckBox{spacing:8px;}
+ QCheckBox::indicator{width:14px;height:14px;background:white;border:2px solid #78978c;border-radius:4px;}
+ QCheckBox::indicator:checked{background:#13a37a;border:2px solid #075f4a;}
+ QComboBox QAbstractItemView {background:white;selection-background-color:#daf5e7;selection-color:#143729;}
+ QChartView {border:none;background:white;}
  QToolTip{background:#163f35;color:white;}
  )");
 }

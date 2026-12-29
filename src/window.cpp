@@ -81,9 +81,18 @@ Window::Window(Store &s, Controller &controller) : db(s), control(controller) {
         feedNow->setEnabled(control.online);
     });
     connect(&control, &Controller::event, this, [this](QString text) {
-        log->appendPlainText(QTime::currentTime().toString("HH:mm:ss  ") + text);
+        auto line = QTime::currentTime().toString("HH:mm:ss  ") + text;
+        log->appendPlainText(line);
+        if (qEnvironmentVariableIsSet("PAWTIME_TRACE"))
+            qInfo().noquote() << line;
     });
     auto timer = new QTimer(this);
+    connect(timer, &QTimer::timeout, this, [this, day = QDate::currentDate()]() mutable {
+        if (day != QDate::currentDate()) {
+            day = QDate::currentDate();
+            refresh();
+        }
+    });
     connect(timer, &QTimer::timeout, this, [this] {
         clockLabel->setText(QDateTime::currentDateTime().toString("yyyy / MM / dd      HH:mm:ss"));
     });

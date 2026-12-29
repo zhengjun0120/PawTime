@@ -7,6 +7,7 @@
 #include <QtCharts/QValueAxis>
 namespace {
 void replaceChart(QChartView *view, QChart *chart) {
+    chart->setBackgroundRoundness(0);
     chart->setMargins({0, 0, 0, 0});
     chart->layout()->setContentsMargins(0, 0, 0, 0);
     for (auto a : chart->axes()) {

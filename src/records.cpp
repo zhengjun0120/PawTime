@@ -22,10 +22,10 @@ void Window::records() {
 }
 void Window::refresh() {
     auto day = QDate::currentDate().toString(Qt::ISODate);
-    auto today =
-        db.rows("SELECT IFNULL(SUM(grams),0),COUNT(*) FROM feeds WHERE result='成功' AND stamp>=?",
-                {day})
-            .value(0);
+    auto today = db.rows("SELECT IFNULL(SUM(grams),0),COUNT(*) FROM feeds WHERE result='成功' AND "
+                         "stamp>=? AND stamp<?",
+                         {day, QDate::currentDate().addDays(1).toString(Qt::ISODate)})
+                     .value(0);
     metric[3]->setText(QString::number(today.value(0).toInt()) + " g");
     summary->setText(QString("共 %1 次  ·  全部宠物").arg(today.value(1).toInt()));
     auto n = db.scalar("SELECT count(*) FROM plans WHERE enabled").toInt();
