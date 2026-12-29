@@ -1,0 +1,10 @@
+********* Start testing of Integration *********
+Config: Using QtTest library 6.11.2, Qt 6.11.2 (x86_64-little_endian-llp64 shared (dynamic) release build; by GCC 13.1.0), windows 11
+PASS   : Integration::initTestCase()
+FAIL!  : Integration::burstStatus() Compared values are not the same
+   Actual   (s.scalar("SELECT stock FROM samples ORDER BY stamp DESC LIMIT 1").toInt()): 1360
+   Expected (37)                                                                       : 37
+D:/homework/qt1/qt_end/PawTime/tests/integration.cpp(87) : failure location
+PASS   : Integration::cleanupTestCase()
+Totals: 2 passed, 1 failed, 0 skipped, 0 blacklisted, 696ms
+********* Finished testing of Integration *********

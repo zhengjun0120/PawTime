@@ -1,0 +1,11 @@
+********* Start testing of Protocol *********
+Config: Using QtTest library 6.11.2, Qt 6.11.2 (x86_64-little_endian-llp64 shared (dynamic) release build; by GCC 13.1.0), windows 11
+PASS   : Protocol::initTestCase()
+PASS   : Protocol::splitAndMerge()
+PASS   : Protocol::rejectBadInput()
+PASS   : Protocol::duplicate()
+PASS   : Protocol::emptyBin()
+PASS   : Protocol::limit()
+PASS   : Protocol::cleanupTestCase()
+Totals: 7 passed, 0 failed, 0 skipped, 0 blacklisted, 5ms
+********* Finished testing of Protocol *********

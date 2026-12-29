@@ -1,0 +1,10 @@
+********* Start testing of Integration *********
+Config: Using QtTest library 6.11.2, Qt 6.11.2 (x86_64-little_endian-llp64 shared (dynamic) release build; by GCC 13.1.0), windows 11
+PASS   : Integration::initTestCase()
+FAIL!  : Integration::startupSchedule() Compared values are not the same
+   Actual   (s.scalar("SELECT result FROM feeds").toString()): "\u672A\u53D1\u9001"
+   Expected (QString("成功"))                              : "\u6210\u529F"
+D:/homework/qt1/qt_end/PawTime/tests/integration.cpp(69) : failure location
+PASS   : Integration::cleanupTestCase()
+Totals: 2 passed, 1 failed, 0 skipped, 0 blacklisted, 8847ms
+********* Finished testing of Integration *********

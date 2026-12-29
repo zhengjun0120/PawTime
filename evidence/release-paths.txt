@@ -1,0 +1,4 @@
+21144 ['D:\\homework\\qt1\\qt_end\\deliver\\Release\\Qt6Widgets.dll', 'D:\\homework\\qt1\\qt_end\\deliver\\Release\\Qt6Gui.dll', 'D:\\homework\\qt1\\qt_end\\deliver\\Release\\Qt6Core.dll', 'D:\\homework\\qt1\\qt_end\\deliver\\Release\\Qt6Network.dll']
+27504 ['D:\\homework\\qt1\\qt_end\\deliver\\Release\\Qt6Charts.dll', 'D:\\homework\\qt1\\qt_end\\deliver\\Release\\Qt6Widgets.dll', 'D:\\homework\\qt1\\qt_end\\deliver\\Release\\Qt6Gui.dll', 'D:\\homework\\qt1\\qt_end\\deliver\\Release\\Qt6Core.dll', 'D:\\homework\\qt1\\qt_end\\deliver\\Release\\sqldrivers\\qsqlite.dll', 'D:\\homework\\qt1\\qt_end\\deliver\\Release\\Qt6Network.dll', 'D:\\homework\\qt1\\qt_end\\deliver\\Release\\Qt6OpenGL.dll', 'D:\\homework\\qt1\\qt_end\\deliver\\Release\\Qt6Sql.dll', 'D:\\homework\\qt1\\qt_end\\deliver\\Release\\Qt6OpenGLWidgets.dll']
+exit 0
+exit 0
