@@ -1,31 +1,30 @@
-17:22:04  TCP 已连接，等待 PT-01 状态
-17:22:04  RX {"device":"PT-01","rh":55,"seq":"eccc4034-c718-45df-aea8-fc0c770aaa08","stock":1360,"temp10":240,"time":"2026-12-29T17:22:04.185","type":"status"}
-17:22:04  设备状态正常
-17:22:04  RX {"device":"PT-01","rh":56,"seq":"8c549ba6-5c9f-47a2-9811-4057bbeb58c1","stock":1360,"temp10":241,"time":"2026-12-29T17:22:04.269","type":"status"}
-17:22:06  RX {"device":"PT-01","rh":56,"seq":"d72c30e8-6130-4807-b348-6cb2624c37c4","stock":1360,"temp10":243,"time":"2026-12-29T17:22:06.269","type":"status"}
-17:22:07  TX {"device":"PT-01","grams":30,"pet":1,"seq":"8d25de8b-5e0f-4d87-b8d5-5cb17c35cde4","time":"2026-12-29T17:22:07.907","type":"feed"}
-17:22:07  RX {"device":"PT-01","grams":30,"ok":true,"reason":"投喂完成","seq":"8d25de8b-5e0f-4d87-b8d5-5cb17c35cde4","stock":1330,"time":"2026-12-29T17:22:07.916","type":"ack"}
-17:22:07  成功 · 投喂完成
-17:22:07  RX {"device":"PT-01","rh":56,"seq":"faf03274-e0da-4db5-b62a-56bdaf80aca0","stock":1330,"temp10":243,"time":"2026-12-29T17:22:07.917","type":"status"}
-17:22:08  RX {"device":"PT-01","rh":57,"seq":"55861d51-f1fd-4f36-bd9b-26311620dd43","stock":1330,"temp10":244,"time":"2026-12-29T17:22:08.274","type":"status"}
-17:22:08  TX {"device":"PT-01","grams":30,"pet":1,"seq":"62b80047-d4b0-4ab6-99c9-6e9838aae390","time":"2026-12-29T17:22:08.611","type":"feed"}
-17:22:08  RX {"device":"PT-01","rh":57,"seq":"bb31511f-9eb2-4760-bb28-075a478f8414","stock":1300,"temp10":244,"time":"2026-12-29T17:22:08.619","type":"status"}
-17:22:10  RX {"device":"PT-01","rh":57,"seq":"949705d2-b4ba-4ac4-ad35-661f87b606f5","stock":1300,"temp10":245,"time":"2026-12-29T17:22:10.275","type":"status"}
-17:22:11  待核实 · 应答超时，勿重复投喂
-17:22:12  RX {"device":"PT-01","rh":57,"seq":"14f85370-e746-4932-ad24-fb1eec3fe541","stock":1300,"temp10":245,"time":"2026-12-29T17:22:12.274","type":"status"}
-17:22:12  RX {"device":"PT-01","rh":57,"seq":"9c390004-44f9-45ef-952d-3f2f18f40647","stock":5,"temp10":245,"time":"2026-12-29T17:22:12.962","type":"status"}
-17:22:12  告警 余粮不足 150 g
-17:22:13  TX {"device":"PT-01","grams":30,"pet":1,"seq":"92d06214-f6fb-4ad1-a713-218e0dd03f4b","time":"2026-12-29T17:22:13.317","type":"feed"}
-17:22:13  RX {"device":"PT-01","grams":30,"ok":false,"reason":"粮食不足","seq":"92d06214-f6fb-4ad1-a713-218e0dd03f4b","stock":5,"time":"2026-12-29T17:22:13.329","type":"ack"}
-17:22:13  拒绝 · 粮食不足
-17:22:13  RX {"device":"PT-01","rh":57,"seq":"bb8de2e2-c1b6-47c8-9ec1-4c4f55491c7c","stock":5,"temp10":245,"time":"2026-12-29T17:22:13.330","type":"status"}
-17:22:14  RX {"device":"PT-01","rh":57,"seq":"084e29af-21bb-4fac-abc0-ae62154b6989","stock":5,"temp10":246,"time":"2026-12-29T17:22:14.269","type":"status"}
-17:22:16  RX {"device":"PT-01","rh":56,"seq":"2f51a217-c8ed-4bfb-a80f-e6b8f249de16","stock":5,"temp10":246,"time":"2026-12-29T17:22:16.269","type":"status"}
-17:22:16  RX {"device":"PT-01","rh":56,"seq":"6becdc34-2580-47fa-ab66-5e670610ba32","stock":1360,"temp10":246,"time":"2026-12-29T17:22:16.429","type":"status"}
-17:22:16  设备状态正常
-17:22:17  TX {"device":"PT-01","grams":30,"pet":1,"seq":"014d37a5-6772-4b59-8d43-6e10ad2954f2","time":"2026-12-29T17:22:17.134","type":"feed"}
-17:22:17  RX {"device":"PT-01","grams":30,"ok":true,"reason":"投喂完成","seq":"014d37a5-6772-4b59-8d43-6e10ad2954f2","stock":1330,"time":"2026-12-29T17:22:17.144","type":"ack"}
-17:22:17  成功 · 投喂完成
-17:22:17  RX {"device":"PT-01","rh":56,"seq":"97b41e90-a1d3-4787-b575-6560d90c132b","stock":1330,"temp10":246,"time":"2026-12-29T17:22:17.146","type":"status"}
-17:22:18  RX {"device":"PT-01","rh":55,"seq":"728ee0f5-b15c-4212-afee-f7ead1b3c00e","stock":1330,"temp10":246,"time":"2026-12-29T17:22:18.274","type":"status"}
-17:22:20  RX {"device":"PT-01","rh":55,"seq":"f440a86d-1af6-40e6-9d8e-3b26f763a888","stock":1330,"temp10":245,"time":"2026-12-29T17:22:20.275","type":"status"}
+20:23:29  TCP 已连接，等待 PT-01 状态
+20:23:29  RX {"device":"PT-01","rh":56,"seq":"6e1aef8d-4081-4528-a879-6f778552ca59","stock":1360,"temp10":241,"time":"2026-12-29T20:23:29.353","type":"status"}
+20:23:29  设备状态正常
+20:23:31  RX {"device":"PT-01","rh":56,"seq":"52e30a6b-14cf-49c1-a1f9-d19e53e34ecf","stock":1360,"temp10":243,"time":"2026-12-29T20:23:31.215","type":"status"}
+20:23:33  TX {"device":"PT-01","grams":30,"pet":1,"seq":"36b8039a-8da1-4c17-a650-339ba0412dad","time":"2026-12-29T20:23:33.087","type":"feed"}
+20:23:33  RX {"device":"PT-01","grams":30,"ok":true,"reason":"投喂完成","seq":"36b8039a-8da1-4c17-a650-339ba0412dad","stock":1330,"time":"2026-12-29T20:23:33.103","type":"ack"}
+20:23:33  成功 · 投喂完成
+20:23:33  RX {"device":"PT-01","rh":56,"seq":"4b8e26ca-66f5-4740-9b2a-f47ec4f01b51","stock":1330,"temp10":243,"time":"2026-12-29T20:23:33.103","type":"status"}
+20:23:33  RX {"device":"PT-01","rh":57,"seq":"14f6125f-32f4-4dba-a8dc-32cdf92ed83f","stock":1330,"temp10":244,"time":"2026-12-29T20:23:33.218","type":"status"}
+20:23:33  TX {"device":"PT-01","grams":30,"pet":1,"seq":"b3443cbc-4d59-46ee-af57-5b1a89daaaed","time":"2026-12-29T20:23:33.790","type":"feed"}
+20:23:33  RX {"device":"PT-01","rh":57,"seq":"32d8c5d6-7174-40d6-a3b8-67f1ac04d698","stock":1300,"temp10":244,"time":"2026-12-29T20:23:33.838","type":"status"}
+20:23:35  RX {"device":"PT-01","rh":57,"seq":"d8a2ac08-a67b-468c-b221-cea0b4b658f4","stock":1300,"temp10":245,"time":"2026-12-29T20:23:35.219","type":"status"}
+20:23:37  待核实 · 应答超时，勿重复投喂
+20:23:37  RX {"device":"PT-01","rh":57,"seq":"76c2c81b-ab88-4899-bb5a-b5cb82f1c69d","stock":1300,"temp10":245,"time":"2026-12-29T20:23:37.211","type":"status"}
+20:23:38  RX {"device":"PT-01","rh":57,"seq":"573c0211-4e5b-4e54-b746-d55256b8c99a","stock":5,"temp10":245,"time":"2026-12-29T20:23:38.145","type":"status"}
+20:23:38  告警 余粮不足 150 g
+20:23:38  TX {"device":"PT-01","grams":30,"pet":1,"seq":"92d0c103-7fc0-439d-a9f8-cde7ba393528","time":"2026-12-29T20:23:38.497","type":"feed"}
+20:23:38  RX {"device":"PT-01","grams":30,"ok":false,"reason":"粮食不足","seq":"92d0c103-7fc0-439d-a9f8-cde7ba393528","stock":5,"time":"2026-12-29T20:23:38.505","type":"ack"}
+20:23:38  拒绝 · 粮食不足
+20:23:38  RX {"device":"PT-01","rh":57,"seq":"810f01b4-d525-4020-8861-58c1054d586f","stock":5,"temp10":245,"time":"2026-12-29T20:23:38.505","type":"status"}
+20:23:39  RX {"device":"PT-01","rh":57,"seq":"b9dd311d-2db1-4bb5-951b-110f6f95bb4f","stock":5,"temp10":246,"time":"2026-12-29T20:23:39.224","type":"status"}
+20:23:41  RX {"device":"PT-01","rh":56,"seq":"60710f1f-3198-4526-ad33-aa7efdac9ef8","stock":5,"temp10":246,"time":"2026-12-29T20:23:41.225","type":"status"}
+20:23:41  RX {"device":"PT-01","rh":56,"seq":"43f7efd8-f40b-4cda-8ae8-b80adb3a0196","stock":1360,"temp10":246,"time":"2026-12-29T20:23:41.491","type":"status"}
+20:23:41  设备状态正常
+20:23:42  TX {"device":"PT-01","grams":30,"pet":1,"seq":"7311d55d-39db-4aa8-9747-31a89d68a774","time":"2026-12-29T20:23:42.199","type":"feed"}
+20:23:42  RX {"device":"PT-01","grams":30,"ok":true,"reason":"投喂完成","seq":"7311d55d-39db-4aa8-9747-31a89d68a774","stock":1330,"time":"2026-12-29T20:23:42.211","type":"ack"}
+20:23:42  成功 · 投喂完成
+20:23:42  RX {"device":"PT-01","rh":56,"seq":"f9127774-3cb6-4a66-81a1-6054340ce931","stock":1330,"temp10":246,"time":"2026-12-29T20:23:42.211","type":"status"}
+20:23:43  RX {"device":"PT-01","rh":55,"seq":"3504e398-ec80-4674-9812-4b12f2ccc0d5","stock":1330,"temp10":246,"time":"2026-12-29T20:23:43.236","type":"status"}
+20:23:45  RX {"device":"PT-01","rh":55,"seq":"db42aa68-67f5-4d17-b1d9-d0db2a867923","stock":1330,"temp10":245,"time":"2026-12-29T20:23:45.244","type":"status"}

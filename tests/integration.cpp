@@ -10,6 +10,10 @@ private slots:
         {
             Store s;
             QVERIFY(s.open(path));
+            const auto pets = s.rows("SELECT name,breed FROM pets ORDER BY id");
+            QCOMPARE(pets.size(), 2);
+            QCOMPARE(pets[0], QVariantList({"耄耋", "橘猫"}));
+            QCOMPARE(pets[1], QVariantList({"丑橘", "橘猫"}));
             QVERIFY(s.savePet(0, "O'Neil", "猫", 3));
             QVERIFY(!s.savePet(0, "O'Neil", "猫", 3));
             QVERIFY(s.savePlan(0, 3, QTime(7, 3), 70));

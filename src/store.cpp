@@ -68,7 +68,7 @@ bool Store::open(QString file) {
             return false;
         }
     if (!scalar("SELECT count(*) FROM pets").toInt()) {
-        if (!savePet(0, "栗子", "橘猫", 4.6) || !savePet(0, "团子", "比熊", 5.2) ||
+        if (!savePet(0, "耄耋", "橘猫", 4.6) || !savePet(0, "丑橘", "橘猫", 5.2) ||
             !savePlan(0, 1, QTime(8, 0), 35) || !savePlan(0, 1, QTime(18, 30), 40) ||
             !savePlan(0, 2, QTime(19, 0), 55) || !run("UPDATE plans SET enabled=0")) {
             db.rollback();
