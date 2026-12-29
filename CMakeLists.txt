@@ -25,3 +25,7 @@ add_library(pawui STATIC src/style.cpp)
 target_link_libraries(pawui PUBLIC pawcore Qt6::Widgets)
 add_executable(FeederSim WIN32 src/simulator.cpp)
 target_link_libraries(FeederSim PRIVATE pawui)
+add_executable(PawTime WIN32 src/main.cpp src/window.cpp src/dashboard.cpp
+    src/registry.cpp src/records.cpp src/charts.cpp)
+target_link_libraries(PawTime PRIVATE pawui Qt6::Charts)
+add_dependencies(PawTime FeederSim)
